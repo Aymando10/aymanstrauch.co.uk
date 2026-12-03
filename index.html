@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://aymanstrauch.co.uk/">
+<link rel="icon" href="img/hoopverse-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aymanstrauch.co.uk/">
+<meta property="og:title" content="Ayman Strauch MBCS: apps, websites and software">
+<meta property="og:description" content="Apps, websites and business software from a first-class Computer Science graduate and MBCS. Specialising in sport and fitness, healthcare and education. Fixed prices, weekly progress, no jargon.">
+<meta property="og:image" content="https://aymanstrauch.co.uk/img/hoopverse-player-card.jpg">
+<title>Ayman Strauch MBCS: apps, websites and software for sport, healthcare and education</title>
+<meta name="description" content="Apps, websites and business software from a first-class Computer Science graduate and MBCS. Specialising in sport and fitness, healthcare and education. Fixed prices, weekly progress, no jargon.">
+<style>
+  :root {
+    --paper: #f6f2ea;
+    --paper-2: #efe9dd;
+    --ink: #1c1a17;
+    --ink-2: #4a453d;
+    --ink-3: #7a7266;
+    --line: #ddd5c6;
+    --court: #e2531b;
+    --court-dark: #b8400f;
+    --night: #121110;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* Top bar */
+  .top { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+  .mark { font-family: var(--serif); font-size: 20px; font-weight: 600; text-decoration: none; letter-spacing: -0.01em; }
+  .mark span { color: var(--court); }
+  .mark small { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .08em; color: var(--ink-3); vertical-align: 2px; }
+  .top nav a { margin-left: 22px; font-size: 15px; color: var(--ink-2); text-decoration: none; }
+  .top nav a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { padding: 72px 0 88px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--court-dark); font-weight: 600; margin: 0 0 18px; }
+  h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 6vw, 68px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 26px; max-width: 15ch; }
+  h1 em { font-style: italic; color: var(--court); }
+  .lede { font-size: 20px; color: var(--ink-2); max-width: 36em; margin: 0 0 36px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn { display: inline-block; background: var(--ink); color: var(--paper); padding: 14px 24px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; transition: background .15s; }
+  .btn:hover { background: var(--court-dark); }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  .btn.ghost:hover { background: var(--ink); color: var(--paper); }
+  .proof { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 52px; font-size: 15px; color: var(--ink-3); }
+  .proof b { display: block; font-family: var(--serif); font-size: 30px; font-weight: 500; color: var(--ink); line-height: 1.1; }
+
+  section { padding: 88px 0; }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(30px, 4vw, 44px); letter-spacing: -0.015em; line-height: 1.1; margin: 0 0 14px; }
+  .section-intro { color: var(--ink-2); max-width: 38em; margin: 0 0 48px; font-size: 18px; }
+
+  /* Specialities */
+  .specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .spec { background: #fffdf9; border: 1px solid var(--line); border-radius: 20px; padding: 30px 28px; display: flex; flex-direction: column; }
+  .spec-icon { width: 46px; height: 46px; border-radius: 12px; background: rgba(226,83,27,.1); color: var(--court-dark); display: grid; place-items: center; margin-bottom: 20px; }
+  .spec-icon svg { width: 24px; height: 24px; }
+  .spec h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 1.15; margin: 0 0 10px; }
+  .spec > p { color: var(--ink-2); font-size: 16px; margin: 0 0 18px; }
+  .spec h4 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 10px; font-weight: 600; }
+  .spec ul { padding-left: 18px; margin: 0 0 24px; color: var(--ink-2); font-size: 15px; }
+  .spec ul li { margin-bottom: 6px; }
+  .spec > p.why { margin: auto 0 0; padding-top: 18px; border-top: 1px dashed var(--line); font-size: 15px; color: var(--ink); }
+  .spec .why b { color: var(--court-dark); font-weight: 600; }
+  .others { margin-top: 20px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 20px; padding: 24px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .others p { margin: 0; color: var(--ink-2); font-size: 16px; max-width: 46em; }
+  .others p b { font-family: var(--serif); font-weight: 500; font-size: 21px; color: var(--ink); display: block; margin-bottom: 2px; }
+
+  /* Featured work */
+  .work { background: var(--night); color: #f3efe8; }
+  .work .eyebrow { color: #ff8a52; }
+  .work .section-intro { color: #b9b2a6; }
+  .case { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: start; }
+  .case-head { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+  .case-head img { width: 60px; height: 60px; border-radius: 14px; }
+  .case-head h3 { font-family: var(--serif); font-weight: 500; font-size: 32px; margin: 0; line-height: 1; }
+  .case-head p { margin: 4px 0 0; color: #b9b2a6; font-size: 15px; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; background: rgba(226,83,27,.16); color: #ff9a6a; margin-bottom: 20px; }
+  .case p.desc { color: #d8d2c7; margin: 0 0 22px; }
+  .built { list-style: none; padding: 0; margin: 0 0 26px; }
+  .built li { padding: 10px 0 10px 26px; border-top: 1px solid #2b2926; position: relative; color: #e6e0d6; font-size: 16px; }
+  .built li::before { content: ""; position: absolute; left: 2px; top: 19px; width: 10px; height: 2px; background: var(--court); }
+  .tech { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tech span { font-size: 13px; padding: 5px 11px; border: 1px solid #3a3733; border-radius: 6px; color: #c9c2b6; }
+  .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; display: block; border-radius: 18px; border: 1px solid #2f2c29; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+  .shots figure:nth-child(even) { transform: translateY(36px); }
+  .shots figcaption { font-size: 12px; color: #8f887d; margin-top: 10px; text-align: center; }
+
+  .case-2 { margin-top: 110px; padding-top: 48px; border-top: 1px solid #2b2926; display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; }
+  .widget-demo { background: linear-gradient(160deg, #1f3a2c, #13251c); border-radius: 26px; padding: 30px; max-width: 360px; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+  .widget-demo small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #9fc2ac; }
+  .widget-demo .word { font-family: var(--serif); font-size: 40px; color: #f4f1ea; margin: 8px 0 2px; }
+  .widget-demo .pos { font-style: italic; color: #9fc2ac; font-size: 14px; }
+  .widget-demo .def { color: #e0e8e2; margin-top: 14px; font-size: 15px; }
+
+  /* Services */
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card { background: #fffdf9; border: 1px solid var(--line); border-radius: 18px; padding: 30px 28px; display: flex; flex-direction: column; }
+  .card h3 { font-family: var(--serif); font-weight: 500; font-size: 25px; margin: 0 0 10px; line-height: 1.15; }
+  .card p { color: var(--ink-2); margin: 0 0 18px; font-size: 16px; }
+  .card ul { padding-left: 18px; margin: 0 0 24px; color: var(--ink-2); font-size: 15px; }
+  .card ul li { margin-bottom: 6px; }
+  .price { margin-top: auto; padding-top: 18px; border-top: 1px dashed var(--line); display: flex; justify-content: space-between; align-items: baseline; }
+  .price b { font-family: var(--serif); font-size: 28px; font-weight: 500; }
+  .price span { font-size: 14px; color: var(--ink-3); }
+  .card.feature { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .card.feature p, .card.feature ul { color: #cfc8bc; }
+  .card.feature .price { border-color: #3d3a35; }
+  .card.feature .price span { color: #a59e92; }
+  .note { font-size: 14px; color: var(--ink-3); margin-top: 22px; }
+
+  /* Process */
+  .process { background: var(--paper-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; counter-reset: step; }
+  .step { counter-increment: step; }
+  .step::before { content: counter(step, decimal-leading-zero); display: block; font-family: var(--serif); font-size: 44px; color: var(--court); line-height: 1; margin-bottom: 14px; }
+  .step h3 { font-size: 18px; margin: 0 0 8px; }
+  .step p { color: var(--ink-2); font-size: 15px; margin: 0; }
+
+  /* About + contact */
+  .about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+  .about p { color: var(--ink-2); font-size: 18px; }
+  .contact { background: #fffdf9; border: 1px solid var(--line); border-radius: 22px; padding: 36px; }
+  .contact h3 { font-family: var(--serif); font-weight: 500; font-size: 30px; margin: 0 0 10px; line-height: 1.1; }
+  .contact p { font-size: 16px; color: var(--ink-2); margin: 0 0 24px; }
+  .contact .btn { width: 100%; text-align: center; }
+  .contact .small { font-size: 14px; color: var(--ink-3); margin: 16px 0 0; text-align: center; }
+
+  .creds { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .creds li { background: #fffdf9; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .creds b { display: block; font-family: var(--serif); font-weight: 500; font-size: 19px; line-height: 1.2; color: var(--ink); margin-bottom: 4px; }
+  .creds span { font-size: 14px; color: var(--ink-3); line-height: 1.4; display: block; }
+  @media (max-width: 560px) { .creds { grid-template-columns: 1fr; } }
+  footer { padding: 36px 0 48px; font-size: 14px; color: var(--ink-3); border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  @media (max-width: 880px) {
+    .case, .case-2, .about { grid-template-columns: 1fr; gap: 40px; }
+    .services, .specs { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .shots { grid-template-columns: repeat(2, 1fr); }
+    .shots figure:nth-child(even) { transform: none; }
+    .top nav a:not(:last-child) { display: none; }
+    section { padding: 64px 0; }
+    .hero { padding: 40px 0 64px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#">Ayman Strauch <small>MBCS</small><span>.</span></a>
+    <nav>
+      <a href="#specialities">Specialities</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <p class="eyebrow">App &amp; web developer · North Wales · Working UK-wide</p>
+    <h1>Apps, websites and tools that make your work <em>easier.</em></h1>
+    <p class="lede">I build the app your customers actually open, the website that brings in bookings, and the simple tool that replaces the spreadsheet everyone's scared to touch. I specialise in sport and fitness, healthcare and education, and I'm happy to help any business with a problem to solve.</p>
+    <div class="cta-row">
+      <a class="btn" href="#contact">Tell me about your project</a>
+      <a class="btn ghost" href="#specialities">What I specialise in</a>
+    </div>
+    <div class="proof">
+      <div><b>30,000+</b>lines of app code shipped</div>
+      <div><b>MBCS</b>Professional Member of BCS</div>
+      <div><b>First-class</b>Computer Science (Hons)</div>
+      <div><b>Fixed price</b>agreed before work starts</div>
+    </div>
+  </div>
+</div>
+
+
+<section id="specialities">
+  <div class="wrap">
+    <p class="eyebrow">Specialities</p>
+    <h2>Where I know the ground.</h2>
+    <p class="section-intro">I build for any business, but these are the areas where my background means I already understand how you work, so we spend less time explaining and more time building.</p>
+    <div class="specs">
+      <div class="spec">
+        <div class="spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 2.6 3 10.2 0 12.8M18.4 5.6c-3 2.6-3 10.2 0 12.8"/></svg></div>
+        <h3>Sport &amp; fitness</h3>
+        <p>For coaches, clubs, gyms and personal trainers who want members training more and admin taking less time.</p>
+        <h4>What I build</h4>
+        <ul>
+          <li>Training and coaching apps with plans and progress</li>
+          <li>Club websites with fixtures, news and membership</li>
+          <li>Class, court and session booking</li>
+          <li>Leagues, leaderboards and challenges</li>
+        </ul>
+        <p class="why"><b>Why me:</b> I built HoopVerse, with personal training plans, weekly leagues and camera-based shot analysis.</p>
+      </div>
+      <div class="spec">
+        <div class="spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
+        <h3>Healthcare &amp; clinics</h3>
+        <p>For physios, private clinics, dental and sports-injury practices that want to spend less time on paperwork and more with patients.</p>
+        <h4>What I build</h4>
+        <ul>
+          <li>Online booking and enquiry forms</li>
+          <li>Apps for patient information and home exercises</li>
+          <li>Replacing paper forms and spreadsheets</li>
+          <li>Dashboards and reports from your own data</li>
+        </ul>
+        <p class="why"><b>Why me:</b> I'm studying for an MSc in Clinical Scientific Computing and build data tools professionally. Privacy and UK GDPR are part of the design from day one.</p>
+      </div>
+      <div class="spec">
+        <div class="spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg></div>
+        <h3>Education &amp; learning</h3>
+        <p>For tutors, schools, training providers and course creators who want learners coming back every day.</p>
+        <h4>What I build</h4>
+        <ul>
+          <li>Learning apps, quizzes and daily practice</li>
+          <li>Websites for tutors and training providers</li>
+          <li>Course booking and progress tracking</li>
+          <li>Home-screen widgets and reminders</li>
+        </ul>
+        <p class="why"><b>Why me:</b> I built Word of the Day, a daily learning app with a self-updating home-screen widget.</p>
+      </div>
+    </div>
+    <div class="others">
+      <p><b>Not in these areas?</b>No problem. Cafés, trades, shops, charities, start-ups: if you've got a problem that software could solve, let's talk.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <p class="eyebrow">Featured work</p>
+    <h2>Built, tested and in the hands of real users.</h2>
+    <p class="section-intro">I design and build complete apps myself: the screens, the backend and the App Store release. Here's what that looks like.</p>
+
+    <div class="case">
+      <div>
+        <div class="case-head">
+          <img src="img/hoopverse-icon.png" alt="HoopVerse app icon">
+          <div>
+            <h3>HoopVerse</h3>
+            <p>Basketball training app · iPhone</p>
+          </div>
+        </div>
+        <span class="pill">In beta on TestFlight</span>
+        <p class="desc">A personal basketball coach in your pocket. Players tell it when and where they can train, and it builds a weekly plan, runs each session as a timed workout, and lets friends compete in weekly leagues.</p>
+        <ul class="built">
+          <li>Personal training plans that rebuild around each player's week</li>
+          <li>Workout player with timers, sound cues, haptics and a lock-screen Live Activity</li>
+          <li>Accounts, friends and weekly leagues with promotion and relegation</li>
+          <li>Shot Lab: on-device camera analysis that scores free-throw form</li>
+          <li>Apple Health sync, reminders, streaks and 18 trophies to unlock</li>
+        </ul>
+        <div class="tech">
+          <span>Flutter</span><span>Supabase</span><span>Sign in with Apple</span><span>SwiftUI widgets</span><span>Apple Health</span><span>Automated tests</span>
+        </div>
+      </div>
+      <div class="shots">
+        <figure><img src="img/hoopverse-player-card.jpg" alt="HoopVerse player card with ratings" loading="lazy"><figcaption>Player card</figcaption></figure>
+        <figure><img src="img/hoopverse-league.jpg" alt="HoopVerse weekly league standings" loading="lazy"><figcaption>Weekly leagues</figcaption></figure>
+        <figure><img src="img/hoopverse-train.jpg" alt="HoopVerse today's workout screen" loading="lazy"><figcaption>Today's workout</figcaption></figure>
+        <figure><img src="img/hoopverse-shot-lab.jpg" alt="HoopVerse Shot Lab form analysis results" loading="lazy"><figcaption>Shot Lab results</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="case-2">
+      <div>
+        <div class="case-head">
+          <div>
+            <h3>Word of the Day</h3>
+            <p>Vocabulary app with home-screen widget · iPhone &amp; Android</p>
+          </div>
+        </div>
+        <p class="desc">A calm daily habit: a new word every morning, right on your home screen. Users pick categories and difficulty, save words to a journal, and get a gentle daily reminder.</p>
+        <ul class="built">
+          <li>Home-screen widget that updates itself every day</li>
+          <li>504 hand-picked words across categories and difficulty levels</li>
+          <li>Personal word journal and daily notifications</li>
+          <li>First-launch guide that walks users through adding the widget</li>
+        </ul>
+        <div class="tech"><span>Flutter</span><span>Home-screen widgets</span><span>Local notifications</span></div>
+      </div>
+      <div>
+        <div class="widget-demo" aria-label="Example of the Word of the Day widget">
+          <small>Word of the day</small>
+          <div class="word">Sonder</div>
+          <div class="pos">noun</div>
+          <div class="def">The realisation that every passer-by has a life as vivid and complex as your own.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>Three ways I can help.</h2>
+    <p class="section-intro">Every project gets a fixed quote before any work starts, so you know exactly what you're paying and what you're getting.</p>
+    <div class="services">
+      <div class="card">
+        <h3>A website that brings in customers</h3>
+        <p>For clubs, clinics, tutors and local businesses that need to look professional online and take enquiries or bookings.</p>
+        <ul>
+          <li>Up to 5 pages, built for phones first</li>
+          <li>Contact or booking form</li>
+          <li>Found on Google for your area</li>
+          <li>Easy for you to update</li>
+        </ul>
+        <div class="price"><b>from £600</b><span>about 2 weeks</span></div>
+      </div>
+      <div class="card feature">
+        <h3>An app for your members or clients</h3>
+        <p>For coaches, clinics, tutors and businesses that want bookings, progress tracking, learning or a members' area in an app.</p>
+        <ul>
+          <li>iPhone and Android from one build</li>
+          <li>Accounts, notifications, payments if needed</li>
+          <li>Published to the App Store and Google Play</li>
+          <li>30 days of fixes after launch</li>
+        </ul>
+        <div class="price"><b>from £3,000</b><span>4–8 weeks</span></div>
+      </div>
+      <div class="card">
+        <h3>Spreadsheet into a proper tool</h3>
+        <p>For any business running on a spreadsheet that's grown out of control. I turn it into a simple tool with forms, reports and charts.</p>
+        <ul>
+          <li>Built around how you already work</li>
+          <li>Reports and charts at a click</li>
+          <li>Desktop, web or phone</li>
+          <li>Your data stays yours</li>
+        </ul>
+        <div class="price"><b>from £800</b><span>2–4 weeks</span></div>
+      </div>
+    </div>
+    <p class="note">Not sure which you need? That's what the free call is for.</p>
+  </div>
+</section>
+
+<section class="process" id="how">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>Simple, and no surprises.</h2>
+    <p class="section-intro">You'll always know what's happening, what it costs, and when it'll be ready.</p>
+    <div class="steps">
+      <div class="step"><h3>Free 20-minute call</h3><p>Tell me what you need. I'll tell you honestly whether I can help and roughly what it'll take.</p></div>
+      <div class="step"><h3>Fixed quote</h3><p>A clear written quote: what's included, the price and the timeline. A 50% deposit starts the work.</p></div>
+      <div class="step"><h3>Weekly progress</h3><p>Every week you get something to try on your own phone or laptop, so you can steer as we go.</p></div>
+      <div class="step"><h3>Launch and support</h3><p>I handle the launch and fix anything that comes up in the first 30 days. The rest is paid on launch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">About me</p>
+      <h2>A developer you can actually talk to.</h2>
+      <p>I'm Ayman, a first-class Computer Science graduate and a Professional Member of BCS, The Chartered Institute for IT. By day I build internal software and data tools; evenings and weekends I build apps like HoopVerse, from the first sketch to the App Store.</p>
+      <p>I work with a small number of clients at a time, so you deal with me directly from the first call to launch day. No account managers and no handing your project to someone else.</p>
+      <ul class="creds">
+        <li><b>Computer Science (Hons), First Class</b><span>University of Lancashire</span></li>
+        <li><b>MBCS</b><span>Professional Member of BCS, The Chartered Institute for IT</span></li>
+        <li><b>MSc Clinical Scientific Computing</b><span>In progress, studying part-time alongside my work</span></li>
+        <li><b>Professional developer</b><span>Building software and data tools every working day</span></li>
+      </ul>
+    </div>
+    <div class="contact">
+      <h3>Tell me about your project</h3>
+      <p>A few lines is plenty: what you'd like to build, who it's for, and when you'd like it. I reply within one working day.</p>
+      <a class="btn" href="mailto:software@aymanstrauch.co.uk?subject=Project%20enquiry">Email me</a>
+      <p class="small"><a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <span>© 2026 Ayman Strauch MBCS</span>
+    <span>Apps · Websites · Business tools</span>
+  </footer>
+</div>
+
+</body>
+</html>
