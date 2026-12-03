@@ -20,7 +20,7 @@
     --paper-2: #efe9dd;
     --ink: #1c1a17;
     --ink-2: #4a453d;
-    --ink-3: #7a7266;
+    --ink-3: #655d52;
     --line: #ddd5c6;
     --court: #e2531b;
     --court-dark: #b8400f;
@@ -32,6 +32,11 @@
   html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--court-dark); outline-offset: 3px; border-radius: 6px; }
+  .work a:focus-visible { outline-color: #ff8a52; }
+  .skip { position: absolute; left: 16px; top: -60px; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 8px; z-index: 10; text-decoration: none; font-weight: 600; }
+  .skip:focus { top: 16px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
   /* Top bar */
@@ -143,7 +148,12 @@
   .creds b { display: block; font-family: var(--serif); font-weight: 500; font-size: 19px; line-height: 1.2; color: var(--ink); margin-bottom: 4px; }
   .creds span { font-size: 14px; color: var(--ink-3); line-height: 1.4; display: block; }
   @media (max-width: 560px) { .creds { grid-template-columns: 1fr; } }
-  footer { padding: 36px 0 48px; font-size: 14px; color: var(--ink-3); border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer { padding: 36px 0 48px; font-size: 14px; color: var(--ink-3); border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+  footer p { margin: 0 0 6px; }
+  footer strong { color: var(--ink); font-weight: 600; }
+  footer .legal { font-size: 12px; max-width: 60em; }
+  .foot-links a { margin-left: 18px; display: inline-block; padding: 4px 0; }
+  .foot-links a:first-child { margin-left: 0; }
 
   @media (max-width: 880px) {
     .case, .case-2, .about { grid-template-columns: 1fr; gap: 40px; }
@@ -158,11 +168,12 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 
 <div class="wrap">
   <header class="top">
-    <a class="mark" href="#">Ayman Strauch <small>MBCS</small><span>.</span></a>
-    <nav>
+    <a class="mark" href="#main" aria-label="Ayman Strauch MBCS, back to top">Ayman Strauch <small>MBCS</small><span>.</span></a>
+    <nav aria-label="Main">
       <a href="#specialities">Specialities</a>
       <a href="#work">Work</a>
       <a href="#services">Services</a>
@@ -170,6 +181,10 @@
       <a href="#contact">Contact</a>
     </nav>
   </header>
+</div>
+
+<main id="main">
+<div class="wrap">
 
   <div class="hero">
     <p class="eyebrow">App &amp; web developer · North Wales · Working UK-wide</p>
@@ -180,7 +195,7 @@
       <a class="btn ghost" href="#specialities">What I specialise in</a>
     </div>
     <div class="proof">
-      <div><b>30,000+</b>lines of app code shipped</div>
+      <div><b>30,000+</b>lines of app code written</div>
       <div><b>MBCS</b>Professional Member of BCS</div>
       <div><b>First-class</b>Computer Science (Hons)</div>
       <div><b>Fixed price</b>agreed before work starts</div>
@@ -196,7 +211,7 @@
     <p class="section-intro">I build for any business, but these are the areas where my background means I already understand how you work, so we spend less time explaining and more time building.</p>
     <div class="specs">
       <div class="spec">
-        <div class="spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 2.6 3 10.2 0 12.8M18.4 5.6c-3 2.6-3 10.2 0 12.8"/></svg></div>
+        <div class="spec-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 2.6 3 10.2 0 12.8M18.4 5.6c-3 2.6-3 10.2 0 12.8"/></svg></div>
         <h3>Sport &amp; fitness</h3>
         <p>For coaches, clubs, gyms and personal trainers who want members training more and admin taking less time.</p>
         <h4>What I build</h4>
@@ -209,7 +224,7 @@
         <p class="why"><b>Why me:</b> I built HoopVerse, with personal training plans, weekly leagues and camera-based shot analysis.</p>
       </div>
       <div class="spec">
-        <div class="spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
+        <div class="spec-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
         <h3>Healthcare &amp; clinics</h3>
         <p>For physios, private clinics, dental and sports-injury practices that want to spend less time on paperwork and more with patients.</p>
         <h4>What I build</h4>
@@ -222,7 +237,7 @@
         <p class="why"><b>Why me:</b> I'm studying for an MSc in Clinical Scientific Computing and build data tools professionally. Privacy and UK GDPR are part of the design from day one.</p>
       </div>
       <div class="spec">
-        <div class="spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg></div>
+        <div class="spec-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg></div>
         <h3>Education &amp; learning</h3>
         <p>For tutors, schools, training providers and course creators who want learners coming back every day.</p>
         <h4>What I build</h4>
@@ -245,7 +260,7 @@
 <section class="work" id="work">
   <div class="wrap">
     <p class="eyebrow">Featured work</p>
-    <h2>Built, tested and in the hands of real users.</h2>
+    <h2>Real apps, designed and built end to end.</h2>
     <p class="section-intro">I design and build complete apps myself: the screens, the backend and the App Store release. Here's what that looks like.</p>
 
     <div class="case">
@@ -296,7 +311,7 @@
         <div class="tech"><span>Flutter</span><span>Home-screen widgets</span><span>Local notifications</span></div>
       </div>
       <div>
-        <div class="widget-demo" aria-label="Example of the Word of the Day widget">
+        <div class="widget-demo" role="img" aria-label="Example Word of the Day widget showing the word Sonder, a noun meaning the realisation that every passer-by has a life as vivid and complex as your own.">
           <small>Word of the day</small>
           <div class="word">Sonder</div>
           <div class="pos">noun</div>
@@ -319,7 +334,7 @@
         <ul>
           <li>Up to 5 pages, built for phones first</li>
           <li>Contact or booking form</li>
-          <li>Found on Google for your area</li>
+          <li>Set up so local customers can find you on Google</li>
           <li>Easy for you to update</li>
         </ul>
         <div class="price"><b>from £600</b><span>about 2 weeks</span></div>
@@ -381,17 +396,25 @@
     </div>
     <div class="contact">
       <h3>Tell me about your project</h3>
-      <p>A few lines is plenty: what you'd like to build, who it's for, and when you'd like it. I reply within one working day.</p>
+      <p>A few lines is plenty: what you'd like to build, who it's for, and when you'd like it. I aim to reply within one working day.</p>
       <a class="btn" href="mailto:software@aymanstrauch.co.uk?subject=Project%20enquiry">Email me</a>
       <p class="small"><a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a></p>
     </div>
   </div>
 </section>
 
+</main>
+
 <div class="wrap">
   <footer>
-    <span>© 2026 Ayman Strauch MBCS</span>
-    <span>Apps · Websites · Business tools</span>
+    <div>
+      <p><strong>Ayman Strauch MBCS</strong>, sole trader · <a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a> · North Wales, UK</p>
+      <p class="legal">Apple, iPhone, App Store and TestFlight are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC. HoopVerse screenshots show demo data.</p>
+    </div>
+    <nav aria-label="Legal" class="foot-links">
+      <a href="privacy.html">Privacy notice</a>
+      <a href="accessibility.html">Accessibility</a>
+    </nav>
   </footer>
 </div>
 
