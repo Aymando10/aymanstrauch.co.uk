@@ -75,7 +75,7 @@
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   a:focus-visible, button:focus-visible { outline: 3px solid var(--court-dark); outline-offset: 3px; border-radius: 6px; }
@@ -205,11 +205,64 @@
     .case, .case-2, .about { grid-template-columns: 1fr; gap: 40px; }
     .services, .specs { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
-    .shots { grid-template-columns: repeat(2, 1fr); }
-    .shots figure:nth-child(even) { transform: none; }
-    .top nav a:not(:last-child) { display: none; }
     section { padding: 64px 0; }
     .hero { padding: 40px 0 64px; }
+
+    /* Menu becomes a row of swipeable chips instead of hiding every link but Contact */
+    .top { flex-wrap: wrap; gap: 14px; padding: 18px 0 6px; }
+    .top nav { display: flex; gap: 8px; width: calc(100% + 48px); margin: 0 -24px; padding: 2px 24px 10px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .top nav::-webkit-scrollbar { display: none; }
+    .top nav { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+    .top nav a { flex: none; margin: 0; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: #fffdf9; font-size: 15px; color: var(--ink); }
+    .top nav a:last-child { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+    /* App screenshots become a swipeable strip */
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -24px; padding: 4px 24px 28px; scroll-padding-inline: 24px; scrollbar-width: none; }
+    .shots::-webkit-scrollbar { display: none; }
+    .shots figure { flex: 0 0 min(62%, 260px); scroll-snap-align: start; }
+    .shots figure:nth-child(even) { transform: none; }
+    .shots:focus-visible { outline: 3px solid #ff8a52; outline-offset: -3px; border-radius: 12px; }
+  }
+
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    section { padding: 56px 0; }
+    .hero { padding: 28px 0 52px; }
+    .eyebrow { font-size: 12px; margin-bottom: 14px; }
+    h1 { margin-bottom: 20px; }
+    h2 { overflow-wrap: break-word; }
+    .lede { font-size: 18px; margin-bottom: 28px; }
+    .section-intro { font-size: 17px; margin-bottom: 32px; }
+
+    /* Full-width, thumb-friendly buttons */
+    .cta-row { flex-direction: column; align-items: stretch; gap: 12px; }
+    .cta-row .btn, .others .btn { text-align: center; }
+    .others .btn { width: 100%; }
+
+    /* Proof points as a 2 x 2 grid instead of four stacked rows */
+    .proof { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 16px; margin-top: 40px; font-size: 14px; }
+    .proof b { font-size: 24px; }
+
+    .spec, .card { padding: 24px 22px; border-radius: 18px; }
+    .spec h3 { font-size: 24px; }
+    .others { padding: 22px; }
+    .case-head h3 { font-size: 28px; }
+    .case-2 { margin-top: 64px; }
+    .widget-demo { padding: 24px; }
+    .widget-demo .word { font-size: 34px; }
+
+    .steps { grid-template-columns: 1fr; gap: 22px; }
+    .step { display: grid; grid-template-columns: 52px 1fr; column-gap: 12px; }
+    .step::before { grid-row: span 2; font-size: 34px; margin: 0; }
+
+    .about { gap: 32px; }
+    .about p { font-size: 17px; }
+    .contact { padding: 26px 22px; }
+    .contact h3 { font-size: 26px; }
+    .contact .small a { display: inline-block; padding: 10px 0; }
+
+    footer { padding-bottom: 36px; }
+    .foot-links a { padding: 10px 0; }
   }
 </style>
 </head>
@@ -331,7 +384,7 @@
           <span>Flutter</span><span>Supabase</span><span>Sign in with Apple</span><span>SwiftUI widgets</span><span>Apple Health</span><span>Automated tests</span>
         </div>
       </div>
-      <div class="shots">
+      <div class="shots" role="region" aria-label="HoopVerse screenshots" tabindex="0">
         <figure><img src="img/hoopverse-player-card.jpg" alt="HoopVerse player card with ratings" loading="lazy"><figcaption>Player card</figcaption></figure>
         <figure><img src="img/hoopverse-league.jpg" alt="HoopVerse weekly league standings" loading="lazy"><figcaption>Weekly leagues</figcaption></figure>
         <figure><img src="img/hoopverse-train.jpg" alt="HoopVerse today's workout screen" loading="lazy"><figcaption>Today's workout</figcaption></figure>
