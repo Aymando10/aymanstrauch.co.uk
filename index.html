@@ -1,231 +1,317 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<script>document.documentElement.classList.add('js');</script>
+<script>
+  document.documentElement.classList.add('js');
+  // Holiday offer ends at midnight on 31 December 2026.
+  if (Date.now() >= Date.parse('2027-01-01T00:00:00Z')) document.documentElement.classList.add('offer-ended');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayman Strauch MBCS | Websites &amp; Software for Businesses in North Wales</title>
+<meta name="description" content="Websites, business software and apps for businesses in North Wales and Cheshire, from a professional software engineer and MBCS. Fixed prices, plain English.">
 <link rel="canonical" href="https://aymanstrauch.co.uk/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "@id": "https://aymanstrauch.co.uk/#business",
-  "name": "Ayman Strauch MBCS",
-  "url": "https://aymanstrauch.co.uk/",
-  "email": "software@aymanstrauch.co.uk",
-  "logo": "https://aymanstrauch.co.uk/img/logo.png",
-  "image": "https://aymanstrauch.co.uk/img/hoopverse-player-card.jpg",
-  "description": "Apps, websites and business software from a first-class Computer Science graduate and MBCS. Specialising in sport and fitness, healthcare and education.",
-  "areaServed": [
-    {
-      "@type": "AdministrativeArea",
-      "name": "North Wales"
-    },
-    {
-      "@type": "Country",
-      "name": "United Kingdom"
-    }
-  ],
-  "priceRange": "££",
-  "knowsAbout": [
-    "Mobile app development",
-    "Website design",
-    "Flutter",
-    "Business software",
-    "Sport and fitness apps",
-    "Healthcare software",
-    "Education apps"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Ayman Strauch",
-    "jobTitle": "App and Web Developer",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "University of Lancashire"
-    },
-    "memberOf": {
-      "@type": "Organization",
-      "name": "BCS, The Chartered Institute for IT"
-    }
-  }
-}
-</script>
+<meta name="theme-color" content="#26133f">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Ayman Strauch MBCS">
 <meta property="og:url" content="https://aymanstrauch.co.uk/">
-<meta property="og:title" content="Ayman Strauch MBCS: apps, websites and software">
-<meta property="og:description" content="Apps, websites and business software from a first-class Computer Science graduate and MBCS. Specialising in sport and fitness, healthcare and education. Fixed prices, weekly progress, no jargon.">
+<meta property="og:title" content="Websites and software for businesses in North Wales | Ayman Strauch MBCS">
+<meta property="og:description" content="A website that brings in enquiries, tools that take the admin off your plate, and apps your clients will use. Fixed prices and plain English.">
 <meta property="og:image" content="https://aymanstrauch.co.uk/img/hoopverse-player-card.jpg">
-<title>Ayman Strauch MBCS | App &amp; Web Developer in North Wales</title>
-<meta name="description" content="Apps, websites and business software from a first-class Computer Science graduate and MBCS. Specialising in sport and fitness, healthcare and education. Fixed prices, weekly progress, no jargon.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://aymanstrauch.co.uk/#business",
+      "name": "Ayman Strauch MBCS",
+      "url": "https://aymanstrauch.co.uk/",
+      "email": "software@aymanstrauch.co.uk",
+      "logo": "https://aymanstrauch.co.uk/img/logo.png",
+      "image": "https://aymanstrauch.co.uk/img/logo.png",
+      "description": "Websites, business software and apps for professional and local businesses in North Wales and Cheshire, with fixed prices and plain English.",
+      "priceRange": "££",
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "North Wales" },
+        { "@type": "AdministrativeArea", "name": "Flintshire" },
+        { "@type": "AdministrativeArea", "name": "Cheshire West and Chester" },
+        { "@type": "Country", "name": "United Kingdom" }
+      ],
+      "knowsAbout": ["Website design", "Small business websites", "Local SEO", "Business software", "Workflow automation", "Booking and enquiry systems for private clinics", "Mobile app development", "Flutter", "Business intelligence", "Reporting and dashboards"],
+      "founder": { "@id": "https://aymanstrauch.co.uk/#ayman" },
+      "sameAs": ["https://www.linkedin.com/in/aymanstrauch100/"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business website" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 600, "priceCurrency": "GBP" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business software and admin automation" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 800, "priceCurrency": "GBP" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "App for clients or members" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 3000, "priceCurrency": "GBP" } }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://aymanstrauch.co.uk/#ayman",
+      "name": "Ayman Strauch",
+      "jobTitle": "Software engineer",
+      "url": "https://aymanstrauch.co.uk/",
+      "sameAs": ["https://www.linkedin.com/in/aymanstrauch100/"],
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Lancashire" },
+      "memberOf": { "@type": "Organization", "name": "BCS, The Chartered Institute for IT" },
+      "knowsLanguage": ["en", "cy"]
+    }
+  ]
+}
+</script>
 <style>
+  /* Heather, slate and gorse: a North Wales palette. Contrast checked against WCAG 2.2. */
   :root {
-    --paper: #f6f2ea;
-    --paper-2: #efe9dd;
-    --ink: #1c1a17;
-    --ink-2: #4a453d;
-    --ink-3: #655d52;
-    --line: #ddd5c6;
-    --court: #e2531b;
-    --court-dark: #b8400f;
-    --night: #121110;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, serif;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --paper: #fbfafd;
+    --mist: #f1ecf7;
+    --ink: #1e2230;
+    --ink-2: #454b5c;
+    --ink-3: #5a6073;
+    --line: #ddd6e8;
+    --heather: #5b2a94;
+    --heather-700: #45206f;
+    --deep: #26133f;
+    --deep-2: #341c55;
+    --deep-line: #4a3170;
+    --lilac: #cdb8f0;
+    --mute-d: #bdb3cf;
+    --gorse: #f4c44a;
+    --display: "Avenir Next", Avenir, "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --wrap: 1120px;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
-  a { color: inherit; }
-  a:focus-visible, button:focus-visible { outline: 3px solid var(--court-dark); outline-offset: 3px; border-radius: 6px; }
-  .work a:focus-visible { outline-color: #ff8a52; }
-  .skip { position: absolute; left: 16px; top: -60px; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 8px; z-index: 10; text-decoration: none; font-weight: 600; }
-  .skip:focus { top: 16px; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .menu-btn__bars span, .js .top-wrap { transition: none; } .js .top nav.is-open { animation: none; } }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; }
+  a { color: var(--heather); text-underline-offset: 3px; }
+  a:hover { color: var(--heather-700); }
+  :focus-visible { outline: 3px solid var(--heather); outline-offset: 3px; border-radius: 6px; }
+  .on-dark :focus-visible { outline-color: var(--gorse); }
+  .skip { position: absolute; left: 16px; top: -60px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; z-index: 50; text-decoration: none; font-weight: 600; }
+  .skip:focus { top: 16px; color: #fff; }
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: var(--display); color: inherit; text-wrap: balance; }
+  p, li { text-wrap: pretty; }
 
-  /* Top bar */
-  .top { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
-  .mark { font-family: var(--serif); font-size: 20px; font-weight: 600; text-decoration: none; letter-spacing: -0.01em; }
-  .mark span { color: var(--court); }
-  .mark small { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .08em; color: var(--ink-3); vertical-align: 2px; }
-  .top nav a { margin-left: 22px; font-size: 15px; color: var(--ink-2); text-decoration: none; }
-  .top nav a:hover { color: var(--ink); }
+  .visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+  /* Holiday offer: shown until the end date, then the usual price returns */
+  [data-offer-off] { display: none !important; }
+  .offer-ended [data-offer] { display: none !important; }
+  .offer-ended [data-offer-off] { display: block !important; }
+  .offer-bar { background: var(--gorse); color: var(--deep); font-size: 15px; }
+  .offer-bar__inner { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 16px; padding: 10px 24px; text-align: center; }
+  .offer-bar p { margin: 0; }
+  .offer-bar a { color: var(--deep); font-weight: 700; }
+  .offer-bar a:hover { color: var(--deep); text-decoration-thickness: 2px; }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 10px; font-weight: 600; font-size: 16px; text-decoration: none; background: var(--heather); color: #fff; border: 2px solid var(--heather); transition: background-color .15s, border-color .15s, color .15s; }
+  .btn:hover { background: var(--heather-700); border-color: var(--heather-700); color: #fff; }
+  .btn--gorse { background: var(--gorse); border-color: var(--gorse); color: var(--deep); }
+  .btn--gorse:hover { background: #fff; border-color: #fff; color: var(--deep); }
+  .btn--line-light { background: transparent; border-color: var(--lilac); color: #fff; }
+  .btn--line-light:hover { background: var(--deep-2); border-color: #fff; color: #fff; }
+
+  /* Header */
+  .top-wrap { background: var(--paper); border-bottom: 1px solid var(--line); }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 16px 0; }
+  .mark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 19px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+  .mark:hover { color: var(--ink); }
+  .mark__logo { width: 34px; height: 34px; flex: none; }
+  .mark > span { white-space: nowrap; }
+  .mark small { font-size: 13px; font-weight: 600; color: var(--ink-3); letter-spacing: 0.02em; }
+  .top nav { display: flex; align-items: center; gap: 4px; }
+  .top nav a { padding: 10px 12px; border-radius: 8px; font-size: 15px; color: var(--ink-2); text-decoration: none; }
+  .top nav a:hover { color: var(--ink); background: var(--mist); }
+  .top nav a.nav-cta { margin-left: 8px; background: var(--heather); color: #fff; font-weight: 600; padding: 10px 16px; }
+  .top nav a.nav-cta:hover { background: var(--heather-700); color: #fff; }
   .menu-btn { display: none; }
 
   /* Hero */
-  .hero { padding: 72px 0 88px; border-bottom: 1px solid var(--line); }
-  .eyebrow { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--court-dark); font-weight: 600; margin: 0 0 18px; }
-  h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 6vw, 68px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 26px; max-width: 15ch; }
-  h1 em { font-style: italic; color: var(--court); }
-  .lede { font-size: 20px; color: var(--ink-2); max-width: 36em; margin: 0 0 36px; }
-  .cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
-  .btn { display: inline-block; background: var(--ink); color: var(--paper); padding: 14px 24px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; transition: background .15s; }
-  .btn:hover { background: var(--court-dark); }
-  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
-  .btn.ghost:hover { background: var(--ink); color: var(--paper); }
-  .proof { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 52px; font-size: 15px; color: var(--ink-3); }
-  .proof b { display: block; font-family: var(--serif); font-size: 30px; font-weight: 500; color: var(--ink); line-height: 1.1; }
+  .hero { background: var(--deep); color: #fff; padding: 80px 0 88px; }
+  .hero__grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+  .hero__place { margin: 0 0 20px; color: var(--lilac); font-size: 16px; font-weight: 500; }
+  .hero h1 { font-size: clamp(38px, 5.4vw, 62px); line-height: 1.04; letter-spacing: -0.025em; font-weight: 700; margin: 0 0 24px; max-width: 14ch; }
+  .hero__lede { font-size: 19px; line-height: 1.55; color: var(--mute-d); margin: 0 0 32px; max-width: 34em; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .creds-strip { list-style: none; padding: 0; margin: 40px 0 0; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 15px; color: var(--mute-d); }
+  .creds-strip li { display: flex; align-items: center; gap: 8px; }
+  .creds-strip svg { width: 18px; height: 18px; flex: none; color: var(--gorse); }
 
-  section { padding: 88px 0; }
-  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(30px, 4vw, 44px); letter-spacing: -0.015em; line-height: 1.1; margin: 0 0 14px; }
-  .section-intro { color: var(--ink-2); max-width: 38em; margin: 0 0 48px; font-size: 18px; }
+  /* The ledger: problems on the left, what gets built on the right */
+  .ledger { background: var(--deep-2); border: 1px solid var(--deep-line); border-radius: 16px; padding: 28px 28px 8px; }
+  .ledger h2 { font-size: 21px; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 18px; color: #fff; }
+  .ledger dl { margin: 0; }
+  .ledger__row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; padding: 18px 0; border-top: 1px solid var(--deep-line); }
+  .ledger dt { color: var(--mute-d); font-size: 15px; line-height: 1.5; }
+  .ledger dd { margin: 0; color: #fff; font-size: 15px; line-height: 1.5; font-weight: 500; padding-left: 20px; border-left: 3px solid var(--gorse); }
+  .ledger__key { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; font-size: 13px; color: var(--lilac); margin-bottom: 8px; }
+  .ledger__key span + span { padding-left: 23px; }
 
-  /* Specialities */
-  .specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .spec { background: #fffdf9; border: 1px solid var(--line); border-radius: 20px; padding: 30px 28px; display: flex; flex-direction: column; }
-  .spec-icon { width: 46px; height: 46px; border-radius: 12px; background: rgba(226,83,27,.1); color: var(--court-dark); display: grid; place-items: center; margin-bottom: 20px; }
-  .spec-icon svg { width: 24px; height: 24px; }
-  .spec h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 1.15; margin: 0 0 10px; }
-  .spec > p { color: var(--ink-2); font-size: 16px; margin: 0 0 18px; }
-  .spec h4 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 10px; font-weight: 600; }
-  .spec ul { padding-left: 18px; margin: 0 0 24px; color: var(--ink-2); font-size: 15px; }
-  .spec ul li { margin-bottom: 6px; }
-  .spec > p.why { margin: auto 0 0; padding-top: 18px; border-top: 1px dashed var(--line); font-size: 15px; color: var(--ink); }
-  .spec .why b { color: var(--court-dark); font-weight: 600; }
-  .others { margin-top: 20px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 20px; padding: 24px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
-  .others p { margin: 0; color: var(--ink-2); font-size: 16px; max-width: 46em; }
-  .others p b { font-family: var(--serif); font-weight: 500; font-size: 21px; color: var(--ink); display: block; margin-bottom: 2px; }
+  /* Sections */
+  section { padding: 96px 0; }
+  .section-head { max-width: 46em; margin-bottom: 48px; }
+  h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; margin: 0 0 14px; }
+  .section-head p { color: var(--ink-2); font-size: 18px; margin: 0; }
 
-  /* Featured work */
-  .work { background: var(--night); color: #f3efe8; }
-  .work .eyebrow { color: #ff8a52; }
-  .work .section-intro { color: #b9b2a6; }
-  .case { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: start; }
-  .case-head { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+  /* Services read like a fee schedule */
+  .fees { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+  .fee { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.3fr) minmax(200px, .55fr); gap: 40px; padding: 36px 0; border-bottom: 1px solid var(--line); }
+  .fee h3 { font-size: 25px; line-height: 1.2; letter-spacing: -0.015em; font-weight: 700; margin: 0 0 10px; }
+  .fee__for { color: var(--ink-2); margin: 0; }
+  .fee ul { margin: 0; padding-left: 20px; color: var(--ink-2); list-style: disc; }
+  .fee li { margin-bottom: 6px; }
+  .fee li::marker { color: var(--heather); }
+  .fee__price { text-align: right; }
+  .fee__price b { display: block; font-family: var(--display); font-size: 28px; font-weight: 700; letter-spacing: -0.02em; color: var(--heather); line-height: 1.1; }
+  .fee__price span { display: block; font-size: 15px; color: var(--ink-3); margin-top: 6px; }
+  .fee__price p { margin: 0; }
+  .fee__tag { display: inline-block; white-space: nowrap; font-size: 14px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--gorse); color: var(--deep); margin-bottom: 10px !important; }
+  .fee__amount s { display: block; font-size: 17px; color: var(--ink-3); text-decoration-thickness: 2px; text-decoration-color: var(--heather); }
+  .fee__amount s span, .fee__amount b span { display: inline; }
+  .fees-note { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; margin-top: 32px; padding: 24px 28px; background: var(--mist); border-radius: 14px; }
+  .fees-note p { margin: 0; color: var(--ink-2); max-width: 52em; }
+  .fees-note strong { color: var(--ink); }
+
+  /* Ongoing care plans */
+  .care { background: var(--deep); color: #fff; }
+  .care .section-head p { color: var(--mute-d); }
+  .plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: stretch; }
+  .plan { position: relative; display: flex; flex-direction: column; padding: 36px 32px 32px; border-radius: 20px; background: var(--deep-2); }
+  .plan--gold { border: 1px solid rgba(244, 196, 74, .55); }
+  .plan--diamond { border: 2px solid transparent; background: linear-gradient(var(--deep-2), var(--deep-2)) padding-box, linear-gradient(135deg, #f4c44a, #fff3c9 30%, #cdb8f0 60%, #f4c44a) border-box; box-shadow: 0 24px 60px rgba(10, 4, 20, .55); }
+  .plan__icon { width: 44px; height: 44px; color: var(--gorse); margin-bottom: 18px; }
+  .plan h3 { font-size: 28px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 10px; }
+  .plan__for { color: var(--mute-d); margin: 0 0 20px; }
+  .plan__price { margin: 0 0 22px; padding-bottom: 22px; border-bottom: 1px solid var(--deep-line); color: var(--mute-d); }
+  .plan__price b { font-family: var(--display); font-size: 40px; font-weight: 700; letter-spacing: -0.02em; color: var(--gorse); margin-right: 6px; }
+  .plan__plus { margin: 0 0 10px; font-weight: 600; color: #fff; }
+  .plan ul { list-style: none; margin: 0 0 28px; padding: 0; }
+  .plan li { position: relative; padding: 7px 0 7px 30px; color: #fff; }
+  .plan li svg { position: absolute; left: 0; top: 10px; width: 18px; height: 18px; color: var(--gorse); }
+  .plan .btn { margin-top: auto; }
+  .plan__badge { position: absolute; top: -15px; right: 28px; margin: 0; padding: 4px 14px; border-radius: 999px; background: var(--gorse); color: var(--deep); font-size: 14px; font-weight: 700; }
+  .plans-note { margin: 28px 0 0; color: var(--mute-d); font-size: 15px; max-width: 52em; }
+
+  /* Who I work with */
+  .clients { background: var(--mist); }
+  .sectors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 64px; }
+  .sector { border-top: 4px solid var(--heather); padding-top: 24px; }
+  .sector h3 { font-size: 22px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 6px; }
+  .sector p { color: var(--ink-2); margin: 0; }
+  .sector .sector__who { font-size: 15px; color: var(--ink-3); margin: 0 0 12px; }
+
+  /* Work */
+  .work { background: var(--deep); color: #fff; }
+  .work .section-head p { color: var(--mute-d); }
+  .case { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 56px; align-items: start; }
+  .case + .case { margin-top: 96px; padding-top: 56px; border-top: 1px solid var(--deep-line); }
+  .case-head { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
   .case-head img { width: 60px; height: 60px; border-radius: 14px; }
-  .case-head h3 { font-family: var(--serif); font-weight: 500; font-size: 32px; margin: 0; line-height: 1; }
-  .case-head p { margin: 4px 0 0; color: #b9b2a6; font-size: 15px; }
-  .pill { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; background: rgba(226,83,27,.16); color: #ff9a6a; margin-bottom: 20px; }
-  .case p.desc { color: #d8d2c7; margin: 0 0 22px; }
-  .built { list-style: none; padding: 0; margin: 0 0 26px; }
-  .built li { padding: 10px 0 10px 26px; border-top: 1px solid #2b2926; position: relative; color: #e6e0d6; font-size: 16px; }
-  .built li::before { content: ""; position: absolute; left: 2px; top: 19px; width: 10px; height: 2px; background: var(--court); }
-  .tech { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tech span { font-size: 13px; padding: 5px 11px; border: 1px solid #3a3733; border-radius: 6px; color: #c9c2b6; }
-  .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .case-head h3 { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; margin: 0; line-height: 1.1; }
+  .case-head p { margin: 4px 0 0; color: var(--mute-d); font-size: 15px; }
+  .status { display: inline-block; font-size: 14px; font-weight: 600; padding: 4px 12px; border-radius: 999px; background: var(--gorse); color: var(--deep); margin-bottom: 20px; }
+  .case__desc { color: var(--mute-d); margin: 0 0 18px; }
+  .case__skills { margin: 0 0 22px; padding: 16px 18px; border-radius: 12px; background: var(--deep-2); color: #fff; font-size: 15px; }
+  .case__skills strong { color: var(--gorse); font-weight: 600; }
+  .built { list-style: none; padding: 0; margin: 0 0 24px; }
+  .built li { padding: 10px 0 10px 24px; border-top: 1px solid var(--deep-line); position: relative; color: #fff; font-size: 16px; }
+  .built li::before { content: ""; position: absolute; left: 2px; top: 20px; width: 10px; height: 3px; border-radius: 2px; background: var(--gorse); }
+  .tech { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .tech li { font-size: 14px; padding: 4px 11px; border: 1px solid var(--deep-line); border-radius: 6px; color: var(--mute-d); }
+  .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
   .shots figure { margin: 0; }
-  .shots img { width: 100%; display: block; border-radius: 18px; border: 1px solid #2f2c29; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
-  .shots figure:nth-child(even) { transform: translateY(36px); }
-  .shots figcaption { font-size: 12px; color: #8f887d; margin-top: 10px; text-align: center; }
-
-  .case-2 { margin-top: 110px; padding-top: 48px; border-top: 1px solid #2b2926; display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; }
-  .widget-demo { background: linear-gradient(160deg, #1f3a2c, #13251c); border-radius: 26px; padding: 30px; max-width: 360px; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
-  .widget-demo small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #9fc2ac; }
-  .widget-demo .word { font-family: var(--serif); font-size: 40px; color: #f4f1ea; margin: 8px 0 2px; }
-  .widget-demo .pos { font-style: italic; color: #9fc2ac; font-size: 14px; }
-  .widget-demo .def { color: #e0e8e2; margin-top: 14px; font-size: 15px; }
-
-  /* Services */
-  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .card { background: #fffdf9; border: 1px solid var(--line); border-radius: 18px; padding: 30px 28px; display: flex; flex-direction: column; }
-  .card h3 { font-family: var(--serif); font-weight: 500; font-size: 25px; margin: 0 0 10px; line-height: 1.15; }
-  .card p { color: var(--ink-2); margin: 0 0 18px; font-size: 16px; }
-  .card ul { padding-left: 18px; margin: 0 0 24px; color: var(--ink-2); font-size: 15px; }
-  .card ul li { margin-bottom: 6px; }
-  .price { margin-top: auto; padding-top: 18px; border-top: 1px dashed var(--line); display: flex; justify-content: space-between; align-items: baseline; }
-  .price b { font-family: var(--serif); font-size: 28px; font-weight: 500; }
-  .price span { font-size: 14px; color: var(--ink-3); }
-  .card.feature { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-  .card.feature p, .card.feature ul { color: #cfc8bc; }
-  .card.feature .price { border-color: #3d3a35; }
-  .card.feature .price span { color: #a59e92; }
-  .note { font-size: 14px; color: var(--ink-3); margin-top: 22px; }
+  .shots img { width: 100%; display: block; border-radius: 18px; border: 1px solid var(--deep-line); box-shadow: 0 18px 40px rgba(10, 4, 20, .5); }
+  .shots figure:nth-child(even) { transform: translateY(32px); }
+  .shots figcaption { font-size: 13px; color: var(--mute-d); margin-top: 10px; text-align: center; }
+  .widget-demo { background: linear-gradient(160deg, #3f2466, #2a1747); border: 1px solid var(--deep-line); border-radius: 24px; padding: 30px; max-width: 360px; box-shadow: 0 18px 40px rgba(10, 4, 20, .5); }
+  .widget-demo small { font-size: 13px; color: var(--lilac); }
+  .widget-demo .word { font-family: var(--display); font-weight: 700; font-size: 40px; letter-spacing: -0.02em; color: #fff; margin: 6px 0 0; }
+  .widget-demo .pos { font-style: italic; color: var(--gorse); font-size: 15px; }
+  .widget-demo .def { color: #fff; margin-top: 14px; font-size: 15px; }
 
   /* Process */
-  .process { background: var(--paper-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; counter-reset: step; }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; counter-reset: step; }
   .step { counter-increment: step; }
-  .step::before { content: counter(step, decimal-leading-zero); display: block; font-family: var(--serif); font-size: 44px; color: var(--court); line-height: 1; margin-bottom: 14px; }
-  .step h3 { font-size: 18px; margin: 0 0 8px; }
-  .step p { color: var(--ink-2); font-size: 15px; margin: 0; }
+  .step::before { content: counter(step); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--heather); color: #fff; font-family: var(--display); font-weight: 700; font-size: 19px; margin-bottom: 16px; }
+  .step h3 { font-size: 19px; font-weight: 700; margin: 0 0 8px; }
+  .step p { color: var(--ink-2); font-size: 16px; margin: 0; }
 
-  /* About + contact */
-  .about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+  /* About and contact */
+  .about-section { border-top: 1px solid var(--line); }
+  .about { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 64px; align-items: start; }
   .about p { color: var(--ink-2); font-size: 18px; }
-  .contact { background: #fffdf9; border: 1px solid var(--line); border-radius: 22px; padding: 36px; }
-  .contact h3 { font-family: var(--serif); font-weight: 500; font-size: 30px; margin: 0 0 10px; line-height: 1.1; }
-  .contact p { font-size: 16px; color: var(--ink-2); margin: 0 0 24px; }
-  .contact .btn { width: 100%; text-align: center; }
-  .contact .small { font-size: 14px; color: var(--ink-3); margin: 16px 0 0; text-align: center; }
+  .creds { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+  .creds li { padding: 14px 0; border-top: 1px solid var(--line); }
+  .creds b { display: block; font-family: var(--display); font-weight: 600; font-size: 17px; line-height: 1.3; color: var(--ink); margin-bottom: 2px; }
+  .creds span { font-size: 15px; color: var(--ink-3); line-height: 1.45; display: block; }
+  .contact { background: var(--deep); color: #fff; border-radius: 18px; padding: 36px; }
+  .contact h2 { font-size: 30px; margin: 0 0 12px; }
+  .contact p { font-size: 17px; color: var(--mute-d); margin: 0 0 24px; }
+  .contact .btn { width: 100%; }
+  .contact__alt { margin: 18px 0 0 !important; font-size: 15px !important; text-align: center; }
+  .contact a:not(.btn) { color: #fff; }
 
-  .creds { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .creds li { background: #fffdf9; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
-  .creds b { display: block; font-family: var(--serif); font-weight: 500; font-size: 19px; line-height: 1.2; color: var(--ink); margin-bottom: 4px; }
-  .creds span { font-size: 14px; color: var(--ink-3); line-height: 1.4; display: block; }
-  @media (max-width: 560px) { .creds { grid-template-columns: 1fr; } }
-  footer { padding: 36px 0 48px; font-size: 14px; color: var(--ink-3); border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+  /* Footer */
+  footer { padding: 36px 0 48px; font-size: 15px; color: var(--ink-3); border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
   footer p { margin: 0 0 6px; }
   footer strong { color: var(--ink); font-weight: 600; }
-  footer .legal { font-size: 12px; max-width: 60em; }
-  .foot-links a { margin-left: 18px; display: inline-block; padding: 4px 0; }
-  .foot-links a:first-child { margin-left: 0; }
+  footer .legal { font-size: 13px; max-width: 60em; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: flex-start; }
+  .foot-links a { display: inline-block; padding: 4px 0; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn, .menu-btn__bars span, .js .top-wrap { transition: none; }
+    .js .top nav.is-open { animation: none; }
+  }
+
+  @media (max-width: 960px) {
+    .hero__grid, .case, .about { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+    .fee { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 32px; }
+    .fee__price { grid-column: 1 / -1; text-align: left; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+    .fee__price span { margin: 0; }
+    .fee__tag { flex-basis: 100%; max-width: max-content; margin-bottom: 0 !important; }
+    .fee__amount { display: flex; align-items: baseline; gap: 12px; }
+    .fee__amount s { display: inline; }
+    .sectors { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .plans { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
 
   @media (max-width: 880px) {
-    .case, .case-2, .about { grid-template-columns: 1fr; gap: 40px; }
-    .services, .specs { grid-template-columns: 1fr; }
-    .steps { grid-template-columns: 1fr 1fr; }
     section { padding: 64px 0; }
-    .hero { padding: 40px 0 64px; }
+    .hero { padding: 48px 0 64px; }
 
     /* Without JavaScript the menu is a row of swipeable chips */
-    .top { flex-wrap: wrap; gap: 14px; padding: 18px 0 6px; }
-    .top nav { display: flex; gap: 8px; width: calc(100% + 48px); margin: 0 -24px; padding: 2px 24px 10px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+    .top { flex-wrap: wrap; gap: 12px; padding: 14px 0 4px; }
+    .top nav { gap: 8px; width: calc(100% + 48px); margin: 0 -24px; padding: 2px 24px 12px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
     .top nav::-webkit-scrollbar { display: none; }
-    .top nav a { flex: none; margin: 0; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: #fffdf9; font-size: 15px; color: var(--ink); }
-    .top nav a:last-child { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    .top nav a { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); }
+    .top nav a.nav-cta { margin-left: 0; border-color: var(--heather); }
 
     /* The slim header stays pinned on phones; jumps and focus land below it */
-    html.js { scroll-padding-top: 84px; }
-    .js .top-wrap { position: sticky; top: 0; z-index: 40; background: var(--paper); transition: box-shadow .2s; }
-    .js .top-wrap.is-stuck { box-shadow: 0 1px 0 var(--line), 0 8px 20px rgba(28,26,23,.06); }
+    html.js { scroll-padding-top: 80px; }
+    .js .top-wrap { position: sticky; top: 0; z-index: 40; transition: box-shadow .2s; }
+    .js .top-wrap.is-stuck { box-shadow: 0 8px 20px rgba(30, 34, 48, .08); }
 
     /* With JavaScript: a Menu button opens the links in a drop-down panel */
-    .js .top { position: relative; flex-wrap: nowrap; padding: 14px 0; }
-    .js .menu-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px 0 14px; border: 1px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); font: 600 15px/1 var(--sans); cursor: pointer; }
-    .js .menu-btn[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
+    .js .top { position: relative; flex-wrap: nowrap; padding: 12px 0; }
+    .js .menu-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px 0 14px; border: 1px solid var(--ink); border-radius: 10px; background: transparent; color: var(--ink); font: 600 15px/1 var(--text); cursor: pointer; }
+    .js .menu-btn[aria-expanded="true"] { background: var(--ink); color: #fff; }
     .menu-btn__bars { position: relative; width: 18px; height: 12px; }
     .menu-btn__bars span { position: absolute; left: 0; width: 100%; height: 2px; border-radius: 2px; background: currentColor; transition: transform .2s, opacity .2s, top .2s; }
     .menu-btn__bars span:nth-child(1) { top: 0; }
@@ -235,14 +321,12 @@
     .menu-btn[aria-expanded="true"] .menu-btn__bars span:nth-child(2) { opacity: 0; }
     .menu-btn[aria-expanded="true"] .menu-btn__bars span:nth-child(3) { top: 5px; transform: rotate(-45deg); }
 
-    .js .top nav { position: absolute; z-index: 30; max-height: calc(100svh - 90px); overflow-y: auto; top: calc(100% - 2px); left: 0; right: 0; width: auto; margin: 0; padding: 8px; flex-direction: column; gap: 2px; overflow-x: hidden; -webkit-mask-image: none; mask-image: none; background: #fffdf9; border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 18px 40px rgba(28,26,23,.16); }
+    .js .top nav { position: absolute; z-index: 30; top: calc(100% + 1px); left: 0; right: 0; width: auto; max-height: calc(100svh - 80px); overflow-y: auto; overflow-x: hidden; margin: 0; padding: 8px; flex-direction: column; align-items: stretch; gap: 2px; background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 40px rgba(30, 34, 48, .16); }
     .js .top nav:not(.is-open) { display: none; }
     .js .top nav.is-open { animation: menu-in .18s ease-out; }
-    .js .top nav a { min-height: 52px; padding: 0 16px; border: 0; border-radius: 12px; background: transparent; font-size: 18px; font-family: var(--serif); justify-content: space-between; }
-    .js .top nav a::after { content: "\2192"; content: "\2192" / ""; font-family: var(--sans); font-size: 16px; color: var(--ink-3); }
-    .js .top nav a:hover { background: var(--paper-2); }
-    .js .top nav a:last-child { margin-top: 6px; justify-content: center; border-radius: 999px; font-family: var(--sans); font-size: 16px; font-weight: 600; background: var(--ink); color: var(--paper); }
-    .js .top nav a:last-child::after { content: none; }
+    .js .top nav a { min-height: 52px; padding: 0 16px; border: 0; border-radius: 10px; background: transparent; font-family: var(--display); font-size: 18px; font-weight: 600; }
+    .js .top nav a:hover { background: var(--mist); }
+    .js .top nav a.nav-cta { margin-top: 6px; justify-content: center; background: var(--heather); color: #fff; font-family: var(--text); font-size: 16px; }
     @keyframes menu-in { from { opacity: 0; transform: translateY(-6px); } }
 
     /* App screenshots become a swipeable strip */
@@ -250,197 +334,320 @@
     .shots::-webkit-scrollbar { display: none; }
     .shots figure { flex: 0 0 min(62%, 260px); scroll-snap-align: start; }
     .shots figure:nth-child(even) { transform: none; }
-    .shots:focus-visible { outline: 3px solid #ff8a52; outline-offset: -3px; border-radius: 12px; }
+    .shots:focus-visible { outline-offset: -3px; border-radius: 12px; }
   }
 
   @media (max-width: 560px) {
     body { font-size: 16px; }
     section { padding: 56px 0; }
-    .hero { padding: 28px 0 52px; }
-    .eyebrow { font-size: 12px; margin-bottom: 14px; }
-    h1 { margin-bottom: 20px; }
+    .hero { padding: 36px 0 52px; }
+    .hero__lede { font-size: 17px; margin-bottom: 28px; }
+    .cta-row { flex-direction: column; }
+    .cta-row .btn { width: 100%; }
+    .creds-strip { flex-direction: column; gap: 10px; margin-top: 32px; }
+    .ledger { padding: 22px 20px 4px; }
+    .ledger__key { display: none; }
+    .ledger__row { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 16px 0; }
+    .ledger dd { padding-left: 14px; }
     h2 { overflow-wrap: break-word; }
-    .lede { font-size: 18px; margin-bottom: 28px; }
-    .section-intro { font-size: 17px; margin-bottom: 32px; }
-
-    /* Full-width, thumb-friendly buttons */
-    .cta-row { flex-direction: column; align-items: stretch; gap: 12px; }
-    .cta-row .btn, .others .btn { text-align: center; }
-    .others .btn { width: 100%; }
-
-    /* Proof points as a 2 x 2 grid instead of four stacked rows */
-    .proof { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 16px; margin-top: 40px; font-size: 14px; }
-    .proof b { font-size: 24px; }
-
-    .spec, .card { padding: 24px 22px; border-radius: 18px; }
-    .spec h3 { font-size: 24px; }
-    .others { padding: 22px; }
-    .case-head h3 { font-size: 28px; }
-    .case-2 { margin-top: 64px; }
+    .section-head { margin-bottom: 32px; }
+    .section-head p { font-size: 17px; }
+    .fee { grid-template-columns: minmax(0, 1fr); padding: 28px 0; }
+    .fee h3 { font-size: 23px; }
+    .fees-note { padding: 22px 20px; }
+    .fees-note .btn { width: 100%; }
+    .plan { padding: 32px 22px 24px; }
+    .plan__price b { font-size: 34px; }
+    .offer-bar__inner { padding: 10px 16px; font-size: 14px; }
+    .steps { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .step { display: grid; grid-template-columns: 56px minmax(0, 1fr); }
+    .step::before { grid-row: span 2; margin: 0; }
+    .case-head h3 { font-size: 26px; }
+    .case + .case { margin-top: 64px; }
     .widget-demo { padding: 24px; }
     .widget-demo .word { font-size: 34px; }
-
-    .steps { grid-template-columns: 1fr; gap: 22px; }
-    .step { display: grid; grid-template-columns: 52px 1fr; column-gap: 12px; }
-    .step::before { grid-row: span 2; font-size: 34px; margin: 0; }
-
-    .about { gap: 32px; }
+    .about { gap: 36px; }
     .about p { font-size: 17px; }
-    .contact { padding: 26px 22px; }
-    .contact h3 { font-size: 26px; }
-    .contact .small a { display: inline-block; padding: 10px 0; }
-
-    footer { padding-bottom: 36px; }
+    .creds { grid-template-columns: minmax(0, 1fr); }
+    .contact { padding: 28px 22px; }
+    .contact h2 { font-size: 26px; }
+    .contact__alt a { display: inline-block; padding: 10px 0; }
     .foot-links a { padding: 10px 0; }
+  }
+
+  @media (max-width: 400px) {
+    .mark { font-size: 17px; gap: 8px; }
+    .mark__logo { width: 30px; height: 30px; }
+    .mark small { display: none; }
+    .js .menu-btn { padding: 0 12px; }
+  }
+
+  @media (forced-colors: active) {
+    .btn, .ledger, .contact, .fees-note, .plan, .fee__tag, .plan__badge { border: 1px solid CanvasText; }
+    .step::before { border: 1px solid CanvasText; }
   }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
-<div class="wrap top-wrap">
-  <header class="top">
-    <a class="mark" href="#main" aria-label="Ayman Strauch MBCS, back to top">Ayman Strauch <small>MBCS</small><span>.</span></a>
-    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-menu">
-      <span class="menu-btn__bars" aria-hidden="true"><span></span><span></span><span></span></span>
-      Menu
-    </button>
-    <nav aria-label="Main" id="main-menu">
-      <a href="#specialities">Specialities</a>
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#how">How it works</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<div class="offer-bar" data-offer>
+  <div class="offer-bar__inner">
+    <p><strong>Holiday offer:</strong> new business websites from £400 instead of £600 when you book by 31 December 2026.</p>
+    <a href="#services">See the offer</a>
+  </div>
+</div>
+
+<div class="top-wrap">
+  <div class="wrap">
+    <header class="top">
+      <a class="mark" href="#main" aria-label="Ayman Strauch MBCS, back to top">
+        <svg class="mark__logo" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#26133f"/><path d="M14 47 27.5 15h5L46 47h-6.2l-3.2-8.2H23.3L20.1 47zm11.2-13.3h9.5L30 21.5z" fill="#fff"/><circle cx="50" cy="44" r="4.5" fill="#f4c44a"/></svg>
+        <span>Ayman Strauch <small>MBCS</small></span>
+      </a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-menu">
+        <span class="menu-btn__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        Menu
+      </button>
+      <nav aria-label="Main" id="main-menu">
+        <a href="#services">Services</a>
+        <a href="#care">Care plans</a>
+        <a href="#clients">Who I help</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Book a free call</a>
+      </nav>
+    </header>
+  </div>
 </div>
 
 <main id="main">
-<div class="wrap">
 
-  <div class="hero">
-    <p class="eyebrow">App &amp; web developer · North Wales · Working UK-wide</p>
-    <h1>Apps, websites and tools that make your work <em>easier.</em></h1>
-    <p class="lede">I build the app your customers actually open, the website that brings in bookings, and the simple tool that replaces the spreadsheet everyone's scared to touch. I specialise in sport and fitness, healthcare and education, and I'm happy to help any business with a problem to solve.</p>
-    <div class="cta-row">
-      <a class="btn" href="#contact">Tell me about your project</a>
-      <a class="btn ghost" href="#specialities">What I specialise in</a>
+<div class="hero on-dark">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="hero__place">Digital solutions for businesses in North Wales and Cheshire</p>
+      <h1>Websites and software that win clients and save hours</h1>
+      <p class="hero__lede">I help professional and local businesses get a website that brings in enquiries, tools that take the admin off your plate, and apps your clients will actually use. Fixed prices, plain English, and one person from the first call to launch.</p>
+      <div class="cta-row">
+        <a class="btn btn--gorse" href="#contact">Book a free 20-minute call</a>
+        <a class="btn btn--line-light" href="#services">See services and prices</a>
+      </div>
+      <ul class="creds-strip" aria-label="Credentials">
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Professional software engineer</li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Business intelligence and reporting</li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>First-class Computer Science, MBCS</li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Fixed quote before any work starts</li>
+      </ul>
     </div>
-    <div class="proof">
-      <div><b>30,000+</b>lines of app code written</div>
-      <div><b>MBCS</b>Professional Member of BCS</div>
-      <div><b>First-class</b>Computer Science (Hons)</div>
-      <div><b>Fixed price</b>agreed before work starts</div>
+
+    <div class="ledger">
+      <h2>What businesses usually come to me with</h2>
+      <div class="ledger__key" aria-hidden="true"><span>The problem</span><span>What I build</span></div>
+      <dl>
+        <div class="ledger__row">
+          <dt>Enquiries arrive by phone, email and Facebook, and some slip through.</dt>
+          <dd>One enquiry form that lands in one inbox and replies to the customer straight away.</dd>
+        </div>
+        <div class="ledger__row">
+          <dt>The website is out of date and hard to find on Google.</dt>
+          <dd>A fast, phone-friendly site, set up for local search and easy for you to update.</dd>
+        </div>
+        <div class="ledger__row">
+          <dt>Key information lives in a spreadsheet only one person understands.</dt>
+          <dd>A simple tool with proper forms, reports at a click and the right access for each person.</dd>
+        </div>
+      </dl>
     </div>
   </div>
 </div>
 
-
-<section id="specialities">
+<section id="services" aria-labelledby="services-title">
   <div class="wrap">
-    <p class="eyebrow">Specialities</p>
-    <h2>Where I know the ground.</h2>
-    <p class="section-intro">I build for any business, but these are the areas where my background means I already understand how you work, so we spend less time explaining and more time building.</p>
-    <div class="specs">
-      <div class="spec">
-        <div class="spec-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 2.6 3 10.2 0 12.8M18.4 5.6c-3 2.6-3 10.2 0 12.8"/></svg></div>
-        <h3>Sport &amp; fitness</h3>
-        <p>For coaches, clubs, gyms and personal trainers who want members training more and admin taking less time.</p>
-        <h4>What I build</h4>
-        <ul>
-          <li>Training and coaching apps with plans and progress</li>
-          <li>Club websites with fixtures, news and membership</li>
-          <li>Class, court and session booking</li>
-          <li>Leagues, leaderboards and challenges</li>
-        </ul>
-        <p class="why"><b>Why me:</b> I built HoopVerse, with personal training plans, weekly leagues and camera-based shot analysis.</p>
-      </div>
-      <div class="spec">
-        <div class="spec-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
-        <h3>Healthcare &amp; clinics</h3>
-        <p>For physios, private clinics, dental and sports-injury practices that want to spend less time on paperwork and more with patients.</p>
-        <h4>What I build</h4>
-        <ul>
-          <li>Online booking and enquiry forms</li>
-          <li>Apps for patient information and home exercises</li>
-          <li>Replacing paper forms and spreadsheets</li>
-          <li>Dashboards and reports from your own data</li>
-        </ul>
-        <p class="why"><b>Why me:</b> I'm studying for an MSc in Clinical Scientific Computing and build data tools professionally. Privacy and UK GDPR are part of the design from day one.</p>
-      </div>
-      <div class="spec">
-        <div class="spec-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg></div>
-        <h3>Education &amp; learning</h3>
-        <p>For tutors, schools, training providers and course creators who want learners coming back every day.</p>
-        <h4>What I build</h4>
-        <ul>
-          <li>Learning apps, quizzes and daily practice</li>
-          <li>Websites for tutors and training providers</li>
-          <li>Course booking and progress tracking</li>
-          <li>Home-screen widgets and reminders</li>
-        </ul>
-        <p class="why"><b>Why me:</b> I built Word of the Day, a daily learning app with a self-updating home-screen widget.</p>
-      </div>
+    <div class="section-head">
+      <h2 id="services-title">What I can do for your business</h2>
+      <p>Every project starts with a fixed written quote, so you know what you're paying, what you're getting and when it'll be ready.</p>
     </div>
-    <div class="others">
-      <p><b>Not in these areas?</b>No problem. Cafés, trades, shops, charities, start-ups: if you've got a problem that software could solve, let's talk.</p>
-      <a class="btn" href="#contact">Get in touch</a>
+    <ul class="fees">
+      <li class="fee">
+        <div>
+          <h3>A website that brings in enquiries</h3>
+          <p class="fee__for">For firms and local businesses that need to look established online and turn visitors into calls, bookings and enquiries.</p>
+        </div>
+        <ul>
+          <li>Up to 5 pages, designed for phones first</li>
+          <li>Enquiry or booking form that goes straight to you</li>
+          <li>Set up so local customers find you on Google</li>
+          <li>Easy for you to update yourself</li>
+        </ul>
+        <div class="fee__price">
+          <p class="fee__tag" data-offer>Offer ends 31 December</p>
+          <p class="fee__amount" data-offer><s><span class="visually-hidden">Usual price: </span>From £600</s> <b><span class="visually-hidden">Holiday price: </span>From £400</b></p>
+          <b data-offer-off>From £600</b>
+          <span>About 2 weeks</span>
+        </div>
+      </li>
+      <li class="fee">
+        <div>
+          <h3>Tools that take the admin away</h3>
+          <p class="fee__for">For businesses running on spreadsheets, paper forms and copy-and-paste. I turn the process into a simple tool your team can rely on.</p>
+        </div>
+        <ul>
+          <li>Built around how you already work</li>
+          <li>Forms, reports and charts at a click</li>
+          <li>On desktop, the web or a phone</li>
+          <li>Your data stays yours, handled in line with UK GDPR</li>
+        </ul>
+        <div class="fee__price"><b>From £800</b><span>2 to 4 weeks</span></div>
+      </li>
+      <li class="fee">
+        <div>
+          <h3>An app for your clients or members</h3>
+          <p class="fee__for">For businesses that want bookings, progress tracking, updates or a members' area in their clients' pockets.</p>
+        </div>
+        <ul>
+          <li>iPhone and Android from one build</li>
+          <li>Accounts, notifications and payments if needed</li>
+          <li>Published to the App Store and Google Play</li>
+          <li>30 days of fixes after launch</li>
+        </ul>
+        <div class="fee__price"><b>From £3,000</b><span>4 to 8 weeks</span></div>
+      </li>
+    </ul>
+    <div class="fees-note">
+      <p><strong>Not sure which you need?</strong> Tell me what's slowing your business down and I'll suggest the simplest fix, even if that's something you already have.</p>
+      <a class="btn" href="#contact">Book a free call</a>
     </div>
   </div>
 </section>
 
-<section class="work" id="work">
+<section class="care on-dark" id="care" aria-labelledby="care-title">
   <div class="wrap">
-    <p class="eyebrow">Featured work</p>
-    <h2>Real apps, designed and built end to end.</h2>
-    <p class="section-intro">I design and build complete apps myself: the screens, the backend and the App Store release. Here's what that looks like.</p>
-
-    <div class="case">
-      <div>
-        <div class="case-head">
-          <img src="img/hoopverse-icon.png" alt="HoopVerse app icon">
-          <div>
-            <h3>HoopVerse</h3>
-            <p>Basketball training app · iPhone</p>
-          </div>
-        </div>
-        <span class="pill">In beta on TestFlight</span>
-        <p class="desc">A personal basketball coach in your pocket. Players tell it when and where they can train, and it builds a weekly plan, runs each session as a timed workout, and lets friends compete in weekly leagues.</p>
-        <ul class="built">
-          <li>Personal training plans that rebuild around each player's week</li>
-          <li>Workout player with timers, sound cues, haptics and a lock-screen Live Activity</li>
-          <li>Accounts, friends and weekly leagues with promotion and relegation</li>
-          <li>Shot Lab: on-device camera analysis that scores free-throw form</li>
-          <li>Apple Health sync, reminders, streaks and 18 trophies to unlock</li>
+    <div class="section-head">
+      <h2 id="care-title">Ongoing care, so you never have to think about it</h2>
+      <p>Once your website or tool is live, I can run it for you month to month: hosting, security, updates and improvements, handled by the person who built it.</p>
+    </div>
+    <div class="plans">
+      <article class="plan plan--gold">
+        <svg class="plan__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m12 6 1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5L11 8z"/><path d="M8.6 13.9 7 22l5-2.6 5 2.6-1.6-8.1"/></svg>
+        <h3>Gold care</h3>
+        <p class="plan__for">Your website looked after properly, with small changes made for you.</p>
+        <p class="plan__price"><b>£49</b>a month</p>
+        <ul>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Hosting, security updates and daily backups</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Uptime monitoring, with problems fixed before customers notice</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Up to 1 hour of changes a month: prices, photos, staff, opening times</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>A short monthly report on visitors, enquiries and Google searches</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Replies within one working day</li>
         </ul>
-        <div class="tech">
-          <span>Flutter</span><span>Supabase</span><span>Sign in with Apple</span><span>SwiftUI widgets</span><span>Apple Health</span><span>Automated tests</span>
-        </div>
+        <a class="btn btn--line-light" href="#contact">Ask about Gold care</a>
+      </article>
+      <article class="plan plan--diamond">
+        <p class="plan__badge">Priority service</p>
+        <svg class="plan__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h11L22 9.5 12 21 2 9.5z"/><path d="M2 9.5h20M9 3.5l-1.5 6L12 21l4.5-11.5-1.5-6M7.5 9.5 12 3.5l4.5 6"/></svg>
+        <h3>Diamond partnership</h3>
+        <p class="plan__for">A developer on call for your business, with priority on everything you need built.</p>
+        <p class="plan__price"><b>£149</b>a month</p>
+        <p class="plan__plus">Everything in Gold, plus:</p>
+        <ul>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Priority delivery: your new projects start first and skip the queue</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Up to 4 hours of changes and small new features every month</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Priority replies, the same working day</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Google Business Profile and local search kept up to date</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Seasonal offers, banners and campaign pages set up for you</li>
+          <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>A quarterly review call with ideas to win more enquiries</li>
+        </ul>
+        <a class="btn btn--gorse" href="#contact">Ask about Diamond</a>
+      </article>
+    </div>
+    <p class="plans-note">Plans run month to month with 30 days' notice to cancel. Your website, domain and data always stay in your name.</p>
+  </div>
+</section>
+
+<section class="clients" id="clients" aria-labelledby="clients-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="clients-title">Who I work with</h2>
+      <p>Mostly owner-run businesses across Flintshire, Deeside, Chester and the rest of North Wales, plus clients anywhere in the UK who are happy to work remotely.</p>
+    </div>
+    <div class="sectors">
+      <div class="sector">
+        <h3>Professional services</h3>
+        <p class="sector__who">Accountants, solicitors, consultants, estate agents</p>
+        <p>A website that shows you're the safe pair of hands, enquiry forms that collect the right details first time, and tools that cut down on chasing clients for paperwork.</p>
       </div>
-      <div class="shots" role="region" aria-label="HoopVerse screenshots" tabindex="0">
-        <figure><img src="img/hoopverse-player-card.jpg" alt="HoopVerse player card with ratings" loading="lazy"><figcaption>Player card</figcaption></figure>
-        <figure><img src="img/hoopverse-league.jpg" alt="HoopVerse weekly league standings" loading="lazy"><figcaption>Weekly leagues</figcaption></figure>
-        <figure><img src="img/hoopverse-train.jpg" alt="HoopVerse today's workout screen" loading="lazy"><figcaption>Today's workout</figcaption></figure>
-        <figure><img src="img/hoopverse-shot-lab.jpg" alt="HoopVerse Shot Lab form analysis results" loading="lazy"><figcaption>Shot Lab results</figcaption></figure>
+      <div class="sector">
+        <h3>Private healthcare</h3>
+        <p class="sector__who">Private clinics, physiotherapists, dentists, sports-injury practices</p>
+        <p>Online booking and enquiry forms, patient information that's easy to find, and admin tools built with privacy and UK GDPR in mind from day one.</p>
+      </div>
+      <div class="sector">
+        <h3>Local businesses</h3>
+        <p class="sector__who">Trades, shops, cafés, salons</p>
+        <p>A site that turns up when people nearby search for what you do, shows your work and prices clearly, and makes it easy to call, book or get a quote.</p>
+      </div>
+      <div class="sector">
+        <h3>Clubs, gyms and training</h3>
+        <p class="sector__who">Martial arts and fitness clubs, coaches, tutors, training providers</p>
+        <p>Timetables, trial-class sign-ups and member apps that keep people coming back, from someone who has built a full training app of his own.</p>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="case-2">
+<section class="work on-dark" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="work-title">Proof I can build it, end to end</h2>
+      <p>I design and build complete products myself: the screens, the backend and the release. These are two of my own apps.</p>
+    </div>
+
+    <article class="case">
+      <div>
+        <div class="case-head">
+          <img src="img/hoopverse-icon.png" alt="HoopVerse app icon" width="60" height="60">
+          <div>
+            <h3>HoopVerse</h3>
+            <p>Basketball training app for iPhone</p>
+          </div>
+        </div>
+        <span class="status">In beta on TestFlight</span>
+        <p class="case__desc">A personal basketball coach in your pocket. Players say when and where they can train, and it builds a weekly plan, runs each session as a timed workout, and lets friends compete in weekly leagues.</p>
+        <p class="case__skills"><strong>What it shows for your project:</strong> accounts and logins, scheduling, notifications and a polished app-store release.</p>
+        <ul class="built">
+          <li>Training plans that rebuild around each player's week</li>
+          <li>Workout player with timers, sound cues and a lock-screen Live Activity</li>
+          <li>Friends and weekly leagues with promotion and relegation</li>
+          <li>Shot Lab: on-device camera analysis that scores free-throw form</li>
+        </ul>
+        <ul class="tech" aria-label="Built with">
+          <li>Flutter</li><li>Supabase</li><li>Sign in with Apple</li><li>Apple Health</li><li>Automated tests</li>
+        </ul>
+      </div>
+      <div class="shots" role="region" aria-label="HoopVerse screenshots" tabindex="0">
+        <figure><img src="img/hoopverse-player-card.jpg" alt="HoopVerse player card with ratings" width="600" height="1304" loading="lazy" decoding="async"><figcaption>Player card</figcaption></figure>
+        <figure><img src="img/hoopverse-league.jpg" alt="HoopVerse weekly league standings" width="600" height="1304" loading="lazy" decoding="async"><figcaption>Weekly leagues</figcaption></figure>
+        <figure><img src="img/hoopverse-train.jpg" alt="HoopVerse today's workout screen" width="600" height="1304" loading="lazy" decoding="async"><figcaption>Today's workout</figcaption></figure>
+        <figure><img src="img/hoopverse-shot-lab.jpg" alt="HoopVerse Shot Lab form analysis results" width="600" height="1304" loading="lazy" decoding="async"><figcaption>Shot Lab results</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="case">
       <div>
         <div class="case-head">
           <div>
             <h3>Word of the Day</h3>
-            <p>Vocabulary app with home-screen widget · iPhone &amp; Android</p>
+            <p>Vocabulary app with a home-screen widget, for iPhone and Android</p>
           </div>
         </div>
-        <p class="desc">A calm daily habit: a new word every morning, right on your home screen. Users pick categories and difficulty, save words to a journal, and get a gentle daily reminder.</p>
+        <p class="case__desc">A calm daily habit: a new word every morning, right on the home screen. Users pick categories and difficulty, save words to a journal, and get a gentle daily reminder.</p>
+        <p class="case__skills"><strong>What it shows for your project:</strong> content that updates itself, reminders people don't switch off, and one build for both phones.</p>
         <ul class="built">
-          <li>Home-screen widget that updates itself every day</li>
-          <li>504 hand-picked words across categories and difficulty levels</li>
+          <li>Home-screen widget that refreshes itself every day</li>
+          <li>504 hand-picked words across categories and levels</li>
           <li>Personal word journal and daily notifications</li>
-          <li>First-launch guide that walks users through adding the widget</li>
         </ul>
-        <div class="tech"><span>Flutter</span><span>Home-screen widgets</span><span>Local notifications</span></div>
+        <ul class="tech" aria-label="Built with"><li>Flutter</li><li>Home-screen widgets</li><li>Local notifications</li></ul>
       </div>
       <div>
         <div class="widget-demo" role="img" aria-label="Example Word of the Day widget showing the word Sonder, a noun meaning the realisation that every passer-by has a life as vivid and complex as your own.">
@@ -450,87 +657,45 @@
           <div class="def">The realisation that every passer-by has a life as vivid and complex as your own.</div>
         </div>
       </div>
-    </div>
+    </article>
   </div>
 </section>
 
-<section id="services">
+<section id="how" aria-labelledby="how-title">
   <div class="wrap">
-    <p class="eyebrow">Services</p>
-    <h2>Three ways I can help.</h2>
-    <p class="section-intro">Every project gets a fixed quote before any work starts, so you know exactly what you're paying and what you're getting.</p>
-    <div class="services">
-      <div class="card">
-        <h3>A website that brings in customers</h3>
-        <p>For clubs, clinics, tutors and local businesses that need to look professional online and take enquiries or bookings.</p>
-        <ul>
-          <li>Up to 5 pages, built for phones first</li>
-          <li>Contact or booking form</li>
-          <li>Set up so local customers can find you on Google</li>
-          <li>Easy for you to update</li>
-        </ul>
-        <div class="price"><b>from £600</b><span>about 2 weeks</span></div>
-      </div>
-      <div class="card feature">
-        <h3>An app for your members or clients</h3>
-        <p>For coaches, clinics, tutors and businesses that want bookings, progress tracking, learning or a members' area in an app.</p>
-        <ul>
-          <li>iPhone and Android from one build</li>
-          <li>Accounts, notifications, payments if needed</li>
-          <li>Published to the App Store and Google Play</li>
-          <li>30 days of fixes after launch</li>
-        </ul>
-        <div class="price"><b>from £3,000</b><span>4–8 weeks</span></div>
-      </div>
-      <div class="card">
-        <h3>Spreadsheet into a proper tool</h3>
-        <p>For any business running on a spreadsheet that's grown out of control. I turn it into a simple tool with forms, reports and charts.</p>
-        <ul>
-          <li>Built around how you already work</li>
-          <li>Reports and charts at a click</li>
-          <li>Desktop, web or phone</li>
-          <li>Your data stays yours</li>
-        </ul>
-        <div class="price"><b>from £800</b><span>2–4 weeks</span></div>
-      </div>
+    <div class="section-head">
+      <h2 id="how-title">How it works</h2>
+      <p>You'll always know what's happening, what it costs and when it'll be ready.</p>
     </div>
-    <p class="note">Not sure which you need? That's what the free call is for.</p>
+    <ol class="steps">
+      <li class="step"><h3>Free 20-minute call</h3><p>Tell me what you need. I'll tell you honestly whether I can help and roughly what it'll take.</p></li>
+      <li class="step"><h3>Fixed quote</h3><p>A clear written quote with what's included, the price and the timeline. A 50% deposit starts the work.</p></li>
+      <li class="step"><h3>Weekly progress</h3><p>Every week you get something to try on your own phone or laptop, so you can steer as we go.</p></li>
+      <li class="step"><h3>Launch and support</h3><p>I handle the launch and fix anything that comes up in the first 30 days. The rest is paid on launch.</p></li>
+    </ol>
   </div>
 </section>
 
-<section class="process" id="how">
-  <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>Simple, and no surprises.</h2>
-    <p class="section-intro">You'll always know what's happening, what it costs, and when it'll be ready.</p>
-    <div class="steps">
-      <div class="step"><h3>Free 20-minute call</h3><p>Tell me what you need. I'll tell you honestly whether I can help and roughly what it'll take.</p></div>
-      <div class="step"><h3>Fixed quote</h3><p>A clear written quote: what's included, the price and the timeline. A 50% deposit starts the work.</p></div>
-      <div class="step"><h3>Weekly progress</h3><p>Every week you get something to try on your own phone or laptop, so you can steer as we go.</p></div>
-      <div class="step"><h3>Launch and support</h3><p>I handle the launch and fix anything that comes up in the first 30 days. The rest is paid on launch.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
+<section class="about-section" id="about" aria-labelledby="about-title">
   <div class="wrap about">
     <div>
-      <p class="eyebrow">About me</p>
-      <h2>A developer you can actually talk to.</h2>
-      <p>I'm Ayman, a first-class Computer Science graduate and a Professional Member of BCS, The Chartered Institute for IT. By day I build internal software and data tools; evenings and weekends I build apps like HoopVerse, from the first sketch to the App Store.</p>
-      <p>I work with a small number of clients at a time, so you deal with me directly from the first call to launch day. No account managers and no handing your project to someone else.</p>
+      <h2 id="about-title">A developer you can actually talk to</h2>
+      <p>I'm Ayman. I work professionally in software engineering and business intelligence: building software, and turning an organisation's data into the reports and dashboards people make decisions from. In my own time I build apps like HoopVerse, from the first sketch to the app store.</p>
+      <p>That experience is backed by a first-class Computer Science degree and Professional Membership of BCS, The Chartered Institute for IT.</p>
+      <p>Before that I spent three years running shifts at a busy independent gelato parlour, so I know what a small business owner's week looks like: rotas, customers, and never enough time for admin.</p>
+      <p>I take on a small number of clients at a time, so you deal with me directly from the first call to launch day. You can also <a href="https://www.linkedin.com/in/aymanstrauch100/" rel="me">find me on LinkedIn</a>.</p>
       <ul class="creds">
-        <li><b>Computer Science (Hons), First Class</b><span>University of Lancashire</span></li>
+        <li><b>Software engineering and business intelligence</b><span>Building software, reports and dashboards professionally</span></li>
+        <li><b>BSc Computer Science (Hons), First Class</b><span>University of Lancashire</span></li>
         <li><b>MBCS</b><span>Professional Member of BCS, The Chartered Institute for IT</span></li>
-        <li><b>MSc Clinical Scientific Computing</b><span>In progress, studying part-time alongside my work</span></li>
-        <li><b>Professional developer</b><span>Building software and data tools every working day</span></li>
+        <li><b>MSc Clinical Scientific Computing</b><span>University of Liverpool, in progress</span></li>
       </ul>
     </div>
-    <div class="contact">
-      <h3>Tell me about your project</h3>
-      <p>A few lines is plenty: what you'd like to build, who it's for, and when you'd like it. I aim to reply within one working day.</p>
-      <a class="btn" href="mailto:software@aymanstrauch.co.uk?subject=Project%20enquiry">Email me</a>
-      <p class="small"><a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a></p>
+    <div class="contact on-dark" id="contact">
+      <h2>Tell me about your business</h2>
+      <p>A few lines is plenty: what's slowing you down, or what you'd like to build, and when you'd like it. I'll reply within one working day to arrange a free 20-minute call.</p>
+      <a class="btn btn--gorse" href="mailto:software@aymanstrauch.co.uk?subject=Project%20enquiry">Email me</a>
+      <p class="contact__alt"><a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a></p>
     </div>
   </div>
 </section>
@@ -540,10 +705,11 @@
 <div class="wrap">
   <footer>
     <div>
-      <p><strong>Ayman Strauch MBCS</strong>, sole trader · <a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a> · North Wales, UK</p>
+      <p><strong>Ayman Strauch MBCS</strong>, sole trader, North Wales. <a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a></p>
       <p class="legal">Apple, iPhone, App Store and TestFlight are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC. HoopVerse screenshots show demo data.</p>
     </div>
-    <nav aria-label="Legal" class="foot-links">
+    <nav aria-label="Footer" class="foot-links">
+      <a href="https://www.linkedin.com/in/aymanstrauch100/" rel="me">LinkedIn</a>
       <a href="privacy.html">Privacy notice</a>
       <a href="accessibility.html">Accessibility</a>
     </nav>
@@ -556,7 +722,7 @@
   const btn = document.querySelector('.menu-btn');
   const menu = document.getElementById('main-menu');
   const header = document.querySelector('.top');
-  if (!btn || !menu) return;
+  if (!btn || !menu || !header) return;
 
   function setOpen(open, returnFocus) {
     btn.setAttribute('aria-expanded', String(open));
